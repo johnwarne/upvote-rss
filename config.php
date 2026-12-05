@@ -468,6 +468,12 @@ $browserless_url = rtrim($browserless_url, '/');
 $browserless_token = $_SERVER["BROWSERLESS_TOKEN"] ?? $_ENV["BROWSERLESS_TOKEN"] ?? '';
 define('BROWSERLESS_URL', $browserless_url);
 define('BROWSERLESS_TOKEN', $browserless_token);
+$browserless_timeout = $_SERVER["BROWSERLESS_TIMEOUT"] ?? $_ENV["BROWSERLESS_TIMEOUT"] ?? 10;
+$browserless_timeout = intval($browserless_timeout);
+if ($browserless_timeout <= 0) {
+  $browserless_timeout = 10;
+}
+define('BROWSERLESS_TIMEOUT', $browserless_timeout);
 
 
 // Readability-JS
