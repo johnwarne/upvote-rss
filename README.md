@@ -274,6 +274,11 @@ BROWSERLESS_URL=http://192.168.1.123:3000
 # Default value: (empty)
 BROWSERLESS_TOKEN=your_browserless_token
 
+# Browserless timeout
+# How many seconds to wait for Browserless to return a page's content if the BROWSERLESS_URL variable is set. Raise it if slow pages time out and their articles arrive without content.
+# Default value: 10
+BROWSERLESS_TIMEOUT=30
+
 # Readability JS server URL
 # The URL to a Readability JS server instance. Can provide better article parsing than the built-in Readability.php parser.
 # Default value: (empty)
